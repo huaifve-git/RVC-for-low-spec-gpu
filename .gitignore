@@ -1,0 +1,96 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+*.egg-info/
+dist/
+build/
+*.log
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# ---- Virtual env / runtime (本地环境，不要提交) ----
+/runtime
+/.venv
+/venv
+/.env
+/venv.sh
+/opt
+
+# ---- RVC Generated / Temp ----
+/TEMP
+/TEMP/*
+/logs/*
+!/logs/mute
+!/logs/mute/**
+!/logs/.gitkeep
+/tools/aria2c/
+/tools/flag.txt
+.tool-versions
+
+# ---- Imported from huggingface.co/lj1995/VoiceConversionWebUI (大文件，需自行下载) ----
+/pretrained
+/pretrained_v2
+/uvr5_weights
+hubert_base.pt
+rmvpe.onnx
+rmvpe.pt
+
+# RVC-for-low-spec-gpu: assets 大模型/权重 (超过100MB，GitHub无法直接推送)
+# 已在子目录中通过 assets/*/ .gitignore 忽略部分，这里在根目录再兜底
+/assets/hubert_base/*.bin
+/assets/hubert_base/*.pt
+/assets/hubert_base/*.pth
+/assets/pretrained/*
+!/assets/pretrained/.gitkeep
+/assets/pretrained_v2/*
+!/assets/pretrained_v2/.gitkeep
+/assets/uvr5_weights/*
+!/assets/uvr5_weights/.gitkeep
+/assets/pymss_weights/*.ckpt
+/assets/pymss_weights/*.pth
+/assets/pymss_weights/*.pt
+/assets/weights/*
+!/assets/weights/.gitignore
+/assets/indices/*
+!/assets/indices/.gitignore
+/assets/rmvpe/*.pt
+/assets/rmvpe/*.onnx
+/assets/rmvpe/*.pth
+!/assets/rmvpe/rmvpe_inputs.pth
+
+# ---- Binary / Media ----
+ffmpeg.exe
+ffmpeg.*
+ffprobe.exe
+ffprobe.*
+*.wav
+*.mp3
+*.flac
+*.m4a
+# 全局忽略大模型扩展名 (仅 assets/logs 下)，避免误伤 configs
+assets/**/*.ckpt
+assets/**/*.pth
+assets/**/*.pt
+assets/**/*.bin
+assets/**/*.onnx
+assets/**/*.index
+logs/**/*.pth
+logs/**/*.index
+!configs/**/*.json
+!assets/rmvpe/rmvpe_inputs.pth
+
+# ---- IDE ----
+.vscode/
+.idea/
+*.code-workspace
+
+# ---- Other ----
+/assets/uvr5_weights/onnx_dereverb_By_FoxJoy
